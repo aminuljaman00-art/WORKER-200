@@ -1,0 +1,12 @@
+# runtime / local only
+chrome-profile/
+jobs/
+logs/
+state/
+node_modules/
+_old/
+
+# windows junk
+Thumbs.db
+desktop.ini
+*.log
